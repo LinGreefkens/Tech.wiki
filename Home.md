@@ -1,6 +1,6 @@
 # Dit zijn een aantal verschillende alternatieven die ik heb gevonden voor het gebruiken van Git/GitHub. En mijn uiteindelijk gekozen strategie.
 
-**Verschillende alternatieven voor Git/GitHub**
+**Verschillende alternatieven voor Git/GitHub** 
 Er zijn verschillende alternatieven voor het gebruik van Git/GitHub, afhankelijk van je specifieke behoeften en vereisten. Hier zijn enkele populaire alternatieven:
 
 GitLab
@@ -22,6 +22,6 @@ Bron: ChatGPT
 Gebruikte prompt: Wat zijn verschillende alternatieven voor het gebruiken van Git/GitHub 
 
 
-**Mijn uiteindelijk gekozen strategie**
+**Mijn uiteindelijk gekozen strategie** 
 Ik kies uiteindelijk toch voor Git en GitHub.
 Ik ben erg nieuw in de "tech-wereld" en vindt alles nog erg lastig. Daarom kies ik er voor om bij de strategieën te blijven die mij worden geïntroduceerd op school. Ik heb het gevoel dat hier dan ook de meeste kennis van is, en ik hier het makkelijkst vragen over kan stellen.
